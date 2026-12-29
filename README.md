@@ -35,7 +35,7 @@
 | 이름 | 시기 |
 |:--|:--|
 | 정보처리기사 | 2026.09 |
-| 교내 창의융합 앱 개발 공모전 장려상 | 2021 |
+| 교내 창의융합 앱 개발 공모전 장려상 | 2021.06 |
 
 ### <img src="./assets/icon-algorithm.svg" width="24" align="absmiddle" alt=""> Algorithm
 
