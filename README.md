@@ -1,10 +1,10 @@
 ## 백엔드 개발자 최용수
 
-### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icon-think-dark.svg"><img src="./assets/icon-think-light.svg" width="22" align="absmiddle" alt=""></picture> How I Think
+### <img src="./assets/icon-think.svg" width="24" align="absmiddle" alt=""> How I Think
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/talk-dark.svg"><img src="./assets/talk-light.svg" width="100%" alt="이게 맞겠지, 정말 그럴까? 확인해 보자"></picture>
 
-### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icon-stack-dark.svg"><img src="./assets/icon-stack-light.svg" width="22" align="absmiddle" alt=""></picture> Tech Stack
+### <img src="./assets/icon-stack.svg" width="24" align="absmiddle" alt=""> Tech Stack
 
 | 분류 | 기술 |
 |:--|:--|
@@ -14,7 +14,7 @@
 | Test | <img src="https://img.shields.io/badge/JUnit5-25A162?style=flat-square&logo=junit5&logoColor=white" alt="JUnit5"> <img src="https://img.shields.io/badge/k6-7D64FF?style=flat-square&logo=k6&logoColor=white" alt="k6"> |
 | Frontend | <img src="https://img.shields.io/badge/JavaScript-C9A800?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript"> <img src="https://img.shields.io/badge/React-149ECA?style=flat-square&logo=react&logoColor=white" alt="React"> <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white" alt="CSS3"> |
 
-### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icon-projects-dark.svg"><img src="./assets/icon-projects-light.svg" width="22" align="absmiddle" alt=""></picture> Projects
+### <img src="./assets/icon-projects.svg" width="24" align="absmiddle" alt=""> Projects
 
 | 프로젝트 | 소개 | 기간 |
 |:--|:--|:--|
@@ -22,7 +22,7 @@
 | [그나저나](https://github.com/dragonwaterr/KTB_robin_Full_Community) | 혼자 만든 커뮤니티 서비스 | 2025.09 ~ 2025.12 |
 | [CosMall](https://github.com/dragonwaterr/CosMall) | 화장품 쇼핑몰 | 2025.04 ~ 2025.06 |
 
-### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icon-education-dark.svg"><img src="./assets/icon-education-light.svg" width="22" align="absmiddle" alt=""></picture> Education
+### <img src="./assets/icon-education.svg" width="24" align="absmiddle" alt=""> Education
 
 | 이름 | 과정 | 기간 |
 |:--|:--|:--|
@@ -30,17 +30,17 @@
 | 영남대학교 | 컴퓨터공학과 졸업예정 | 2024.03 ~ 2027.02 |
 | 대구가톨릭대학교 | 컴퓨터공학과 수료 | 2020.03 ~ 2023.12 |
 
-### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icon-awards-dark.svg"><img src="./assets/icon-awards-light.svg" width="22" align="absmiddle" alt=""></picture> Awards & Certifications
+### <img src="./assets/icon-awards.svg" width="24" align="absmiddle" alt=""> Awards & Certifications
 
 | 이름 | 시기 |
 |:--|:--|
 | 정보처리기사 | 2026.09 |
 | 교내 창의융합 앱 개발 공모전 장려상 | 2021 |
 
-### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icon-algorithm-dark.svg"><img src="./assets/icon-algorithm-light.svg" width="22" align="absmiddle" alt=""></picture> Algorithm
+### <img src="./assets/icon-algorithm.svg" width="24" align="absmiddle" alt=""> Algorithm
 
 <a href="https://solved.ac/ko/u/dragonwaterr"><img src="https://mazassumnida.wtf/api/v2/generate_badge?handle=dragonwaterr" alt="solved.ac 티어"></a>
 
-### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icon-blog-dark.svg"><img src="./assets/icon-blog-light.svg" width="22" align="absmiddle" alt=""></picture> Blog
+### <img src="./assets/icon-blog.svg" width="24" align="absmiddle" alt=""> Blog
 
 [dragonwaterr.tistory.com](https://dragonwaterr.tistory.com)
