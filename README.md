@@ -18,7 +18,7 @@
 
 | 프로젝트 | 소개 | 기간 |
 |:--|:--|:--|
-| [KlosetLab](https://github.com/100-hours-a-week/10-team-FFS-BE) | AI가 코디를 추천하는 패션 커뮤니티 | 2026.01 ~ 2026.03 |
+| [KlosetLab](https://github.com/100-hours-a-week/10-team-FFS-BE) | AI가 코디를 추천하는 패션 SNS | 2026.01 ~ 2026.03 |
 | [그나저나](https://github.com/dragonwaterr/KTB_robin_Full_Community) | 혼자 만든 커뮤니티 서비스 | 2025.09 ~ 2025.12 |
 | [CosMall](https://github.com/dragonwaterr/CosMall) | 화장품 쇼핑몰 | 2025.04 ~ 2025.06 |
 
